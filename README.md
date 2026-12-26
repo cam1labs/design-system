@@ -4,7 +4,7 @@ O design system do [cam1la.com](https://cam1la.com), o site que apresenta a Cami
 
 A direção se chama **Azulejo**: o branco vidrado e o azul cobalto dos azulejos portugueses das fachadas do Recife Antigo, com uma única fonte firme do título ao texto. O cobalto aparece pouco, mas quando aparece ocupa blocos inteiros, como uma parede de azulejo, e não pingos de cor espalhados.
 
-Versão 0.1.0, a base: cor, tipografia, espaçamento, cantos, movimento e o botão. Componentes maiores entram depois, a partir dela.
+Versão 0.2.0, a base: logo, cor, tipografia, espaçamento, cantos, movimento e o botão. Componentes maiores entram depois, a partir dela.
 
 ## Como usar
 
@@ -31,6 +31,7 @@ Cada token vira uma variável CSS: `var(--ink)`, `var(--space-5)`, `var(--radius
 | `tokens/` | A fonte da verdade, no padrão [W3C Design Tokens 2025.10](https://www.designtokens.org/tr/2025.10/) |
 | `dist/` | CSS gerado a partir dos tokens. Não edite à mão |
 | `components/` | Componentes, cada um com CSS e regras de uso. Por enquanto, o [botão](components/button/README.md) |
+| `logo/` | O logo do cam1la e do cam1labs, o símbolo, o favicon e as [regras de uso](logo/README.md) |
 | `index.html` | Página de demonstração, também gerada |
 | `scripts/` | O que gera e confere os arquivos. Só precisa do Node 20 ou mais novo, sem instalar nada |
 
@@ -47,7 +48,7 @@ As referências são três guias de design (taste-skill, impeccable e as skills 
 
 - **Quase tudo neutro, uma cor que manda.** De 90 a 95% da interface é `bg`, `surface` e `ink`. O cobalto tem dois papéis só: a ação (`cobalt`) e as áreas grandes (`cobalt-field`).
 - **Uma ação cheia por tela.** Só o botão principal é preenchido. O resto é botão secundário ou link.
-- **Destaque por contraste, nunca por cor.** Nada de palavra colorida no título, marca-texto ou faixa atrás de texto.
+- **Destaque por contraste, nunca por cor.** Nada de palavra colorida no título, marca-texto ou faixa atrás de texto. A única exceção é a curva do "l" no [logo](logo/README.md).
 - **Uma escala calma.** O título da abertura é a maior linha da página; todo título de seção tem o mesmo tamanho.
 - **Os detalhes contam.** Números com `tabular-nums`, títulos grandes com espaçamento negativo leve, linhas de no máximo 64 caracteres, movimento rápido e com propósito.
 
