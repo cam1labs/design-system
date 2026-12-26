@@ -19,9 +19,25 @@ const pairs = [
   ['on-field', 'cobalt-field', 'Texto sobre bloco cobalto'],
 ];
 
+// Cada versão do logo tem fundo próprio, igual nos dois temas da página.
+const logos = [
+  ['light', 'light', 'bg', 'Sobre fundo claro'],
+  ['dark', 'dark', 'bg', 'Sobre fundo escuro'],
+  ['on-cobalt', 'light', 'cobalt-field', 'Sobre bloco cobalto'],
+];
+
 const decimal = (n, digits = 1) => n.toFixed(digits).replace('.', ',');
 
 export function renderDemo({ base, themes, version, entries, contrast }) {
+  const logoRows = logos.map(([file, theme, bg, use]) => `
+        <li>
+          <div class="logo" style="background:${themes[theme][bg].$value.hex}">
+            <img src="logo/cam1la-${file}.svg" alt="cam1la">
+            <img src="logo/cam1labs-${file}.svg" alt="cam1labs">
+          </div>
+          <p class="c1-label muted">${use}</p>
+        </li>`).join('');
+
   const colorRows = entries(themes.light).map(([name, token]) => `
         <li>
           <span class="chip" style="background:var(--${name})"></span>
@@ -64,7 +80,9 @@ export function renderDemo({ base, themes, version, entries, contrast }) {
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>cam1labs design system</title>
-<meta name="description" content="Cores, tipografia, espaçamento e botão do design system do cam1la.com, nos temas claro e escuro.">
+<meta name="description" content="Logo, cores, tipografia, espaçamento e botão do design system do cam1la.com, nos temas claro e escuro.">
+<link rel="icon" href="logo/symbol.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="logo/symbol-180.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&display=swap">
@@ -79,12 +97,17 @@ export function renderDemo({ base, themes, version, entries, contrast }) {
   .wrap { max-width: calc(var(--container) + 2 * var(--gutter)); margin: 0 auto; padding-inline: var(--gutter); }
   .muted { color: var(--ink-muted); }
   .hero { padding-top: var(--space-9); }
+  .hero h1 img { display: block; height: 72px; }
   .hero .c1-lead { margin-top: var(--space-5); }
   .actions { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-5); margin-top: var(--space-6); }
   .tiles { display: block; width: 100%; height: 112px; margin-top: var(--space-9); }
   main > section { padding-block: var(--space-10); }
   main > section + section { border-top: 1px solid var(--line); }
   h2 { margin-bottom: 56px; }
+  .logos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-6); }
+  .logo { display: flex; flex-direction: column; align-items: flex-start; justify-content: center; gap: var(--space-6); height: 280px; margin-bottom: var(--space-3); padding: var(--space-6); border: 1px solid var(--line); }
+  .logo img { display: block; height: 56px; max-width: 100%; }
+  .logo .symbol { height: 128px; margin: auto; }
   .colors { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-6) var(--space-7); }
   .colors li { display: grid; grid-template-columns: 96px minmax(0, 1fr); gap: var(--space-5); }
   .colors .c1-body { margin-top: var(--space-2); }
@@ -104,23 +127,26 @@ export function renderDemo({ base, themes, version, entries, contrast }) {
   footer { padding-block: var(--space-6) var(--space-8); border-top: 1px solid var(--line); }
   @media (width < 1024px) {
     .wrap { padding-inline: var(--space-7); }
-    .colors, .measures { grid-template-columns: minmax(0, 1fr); }
+    .colors, .measures, .logos { grid-template-columns: minmax(0, 1fr); }
   }
   @media (width < 640px) {
     .wrap { padding-inline: var(--space-5); }
     .hero { padding-top: var(--space-8); }
+    .hero h1 img { height: 40px; }
     .tiles { margin-top: var(--space-8); }
     main > section { padding-block: var(--space-9); }
     h2 { margin-bottom: var(--space-7); }
     .colors li { grid-template-columns: 64px minmax(0, 1fr); gap: var(--space-4); }
     .chip { height: 64px; }
+    .logo { height: 200px; }
+    .logo img { height: 36px; }
   }
 </style>
 </head>
 <body>
 <header class="c1-field hero">
   <div class="wrap">
-    <h1 class="c1-display">cam1labs</h1>
+    <h1><img src="logo/cam1labs-on-cobalt.svg" alt="cam1labs"></h1>
     <p class="c1-lead">Branco vidrado, azul cobalto e uma letra firme. O design system do cam1la.com, na versão ${version}.</p>
     <div class="actions">
       <a class="c1-btn c1-btn--primary" href="https://github.com/cam1labs/design-system">Ver no GitHub</a>
@@ -139,6 +165,15 @@ export function renderDemo({ base, themes, version, entries, contrast }) {
   </svg>
 </header>
 <main class="wrap">
+  <section id="logo">
+    <h2 class="c1-heading">Logo</h2>
+    <ul class="logos">${logoRows}
+        <li>
+          <div class="logo"><img class="symbol" src="logo/symbol.svg" alt="Símbolo do cam1la"></div>
+          <p class="c1-label muted">Símbolo, para espaços quadrados</p>
+        </li>
+    </ul>
+  </section>
   <section id="cor">
     <h2 class="c1-heading">Cor</h2>
     <ul class="colors">${colorRows}
