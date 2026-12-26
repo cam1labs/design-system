@@ -1,0 +1,403 @@
+{
+  "$schema": "https://www.designtokens.org/schemas/2025.10/format.json",
+  "font": {
+    "$type": "fontFamily",
+    "sans": {
+      "$value": [
+        "Schibsted Grotesk",
+        "Helvetica Neue",
+        "Arial",
+        "system-ui",
+        "sans-serif"
+      ],
+      "$description": "A única família do sistema."
+    }
+  },
+  "typography": {
+    "$type": "typography",
+    "display": {
+      "$value": {
+        "fontFamily": "{font.sans}",
+        "fontSize": {
+          "value": 84,
+          "unit": "px"
+        },
+        "fontWeight": 800,
+        "letterSpacing": {
+          "value": -2.52,
+          "unit": "px"
+        },
+        "lineHeight": 1.0476
+      },
+      "$description": "O título da abertura. Um por página, a maior linha do site."
+    },
+    "display-mobile": {
+      "$value": {
+        "fontFamily": "{font.sans}",
+        "fontSize": {
+          "value": 40,
+          "unit": "px"
+        },
+        "fontWeight": 800,
+        "letterSpacing": {
+          "value": -1.0,
+          "unit": "px"
+        },
+        "lineHeight": 1.1
+      },
+      "$description": "display abaixo de 640px.",
+      "$extensions": {
+        "com.cam1la": {
+          "below": {
+            "value": 640,
+            "unit": "px"
+          }
+        }
+      }
+    },
+    "heading": {
+      "$value": {
+        "fontFamily": "{font.sans}",
+        "fontSize": {
+          "value": 56,
+          "unit": "px"
+        },
+        "fontWeight": 700,
+        "letterSpacing": {
+          "value": -1.4,
+          "unit": "px"
+        },
+        "lineHeight": 1.0714
+      },
+      "$description": "Título de seção, sempre o mesmo tamanho, até duas linhas."
+    },
+    "heading-mobile": {
+      "$value": {
+        "fontFamily": "{font.sans}",
+        "fontSize": {
+          "value": 32,
+          "unit": "px"
+        },
+        "fontWeight": 700,
+        "letterSpacing": {
+          "value": -0.64,
+          "unit": "px"
+        },
+        "lineHeight": 1.125
+      },
+      "$description": "heading abaixo de 640px.",
+      "$extensions": {
+        "com.cam1la": {
+          "below": {
+            "value": 640,
+            "unit": "px"
+          }
+        }
+      }
+    },
+    "title": {
+      "$value": {
+        "fontFamily": "{font.sans}",
+        "fontSize": {
+          "value": 20,
+          "unit": "px"
+        },
+        "fontWeight": 600,
+        "letterSpacing": {
+          "value": -0.2,
+          "unit": "px"
+        },
+        "lineHeight": 1.4
+      },
+      "$description": "Título de item, card ou case."
+    },
+    "lead": {
+      "$value": {
+        "fontFamily": "{font.sans}",
+        "fontSize": {
+          "value": 20,
+          "unit": "px"
+        },
+        "fontWeight": 400,
+        "letterSpacing": {
+          "value": 0,
+          "unit": "px"
+        },
+        "lineHeight": 1.6
+      },
+      "$description": "Primeiro parágrafo sob um título. Nunca no tamanho do corpo."
+    },
+    "lead-mobile": {
+      "$value": {
+        "fontFamily": "{font.sans}",
+        "fontSize": {
+          "value": 18,
+          "unit": "px"
+        },
+        "fontWeight": 400,
+        "letterSpacing": {
+          "value": 0,
+          "unit": "px"
+        },
+        "lineHeight": 1.5556
+      },
+      "$description": "lead abaixo de 640px.",
+      "$extensions": {
+        "com.cam1la": {
+          "below": {
+            "value": 640,
+            "unit": "px"
+          }
+        }
+      }
+    },
+    "body": {
+      "$value": {
+        "fontFamily": "{font.sans}",
+        "fontSize": {
+          "value": 17,
+          "unit": "px"
+        },
+        "fontWeight": 400,
+        "letterSpacing": {
+          "value": 0,
+          "unit": "px"
+        },
+        "lineHeight": 1.5294
+      },
+      "$description": "Texto corrido a partir de 1024px. Linha de no máximo measure."
+    },
+    "body-mobile": {
+      "$value": {
+        "fontFamily": "{font.sans}",
+        "fontSize": {
+          "value": 16,
+          "unit": "px"
+        },
+        "fontWeight": 400,
+        "letterSpacing": {
+          "value": 0,
+          "unit": "px"
+        },
+        "lineHeight": 1.5625
+      },
+      "$description": "Texto corrido abaixo de 1024px.",
+      "$extensions": {
+        "com.cam1la": {
+          "below": {
+            "value": 1024,
+            "unit": "px"
+          }
+        }
+      }
+    },
+    "label": {
+      "$value": {
+        "fontFamily": "{font.sans}",
+        "fontSize": {
+          "value": 13,
+          "unit": "px"
+        },
+        "fontWeight": 500,
+        "letterSpacing": {
+          "value": 0,
+          "unit": "px"
+        },
+        "lineHeight": 1.3846
+      },
+      "$description": "Legendas, datas e rótulos. Nunca caixa-alta espaçada. Nada menor que 13px."
+    },
+    "button": {
+      "$value": {
+        "fontFamily": "{font.sans}",
+        "fontSize": {
+          "value": 15,
+          "unit": "px"
+        },
+        "fontWeight": 600,
+        "letterSpacing": {
+          "value": 0,
+          "unit": "px"
+        },
+        "lineHeight": 1.3333
+      },
+      "$description": "Texto de botão: verbo primeiro, frase curta."
+    }
+  },
+  "space": {
+    "$type": "dimension",
+    "1": {
+      "$value": {
+        "value": 4,
+        "unit": "px"
+      },
+      "$description": "Ajuste fino: ícone e texto."
+    },
+    "2": {
+      "$value": {
+        "value": 8,
+        "unit": "px"
+      },
+      "$description": "Entre itens bem próximos, como rótulo e valor."
+    },
+    "3": {
+      "$value": {
+        "value": 12,
+        "unit": "px"
+      },
+      "$description": "Gap da grade no celular."
+    },
+    "4": {
+      "$value": {
+        "value": 16,
+        "unit": "px"
+      },
+      "$description": "Respiro interno de controles e título até o texto (celular)."
+    },
+    "5": {
+      "$value": {
+        "value": 24,
+        "unit": "px"
+      },
+      "$description": "Entre cards; margem lateral no celular; gap da grade."
+    },
+    "6": {
+      "$value": {
+        "value": 32,
+        "unit": "px"
+      },
+      "$description": "Padding de painéis grandes."
+    },
+    "7": {
+      "$value": {
+        "value": 48,
+        "unit": "px"
+      },
+      "$description": "Título de seção até o conteúdo (celular)."
+    },
+    "8": {
+      "$value": {
+        "value": 64,
+        "unit": "px"
+      },
+      "$description": "Respiro de fim de rodapé; bloco grande."
+    },
+    "9": {
+      "$value": {
+        "value": 96,
+        "unit": "px"
+      },
+      "$description": "Espaço entre seções no celular e tablet."
+    },
+    "10": {
+      "$value": {
+        "value": 128,
+        "unit": "px"
+      },
+      "$description": "Espaço entre seções no desktop."
+    }
+  },
+  "radius": {
+    "$type": "dimension",
+    "none": {
+      "$value": {
+        "value": 0,
+        "unit": "px"
+      },
+      "$description": "Faixas de ponta a ponta e o desenho de azulejo."
+    },
+    "sm": {
+      "$value": {
+        "value": 4,
+        "unit": "px"
+      },
+      "$description": "Botões, campos e pequenos controles."
+    },
+    "md": {
+      "$value": {
+        "value": 6,
+        "unit": "px"
+      },
+      "$description": "Painéis e cards."
+    },
+    "lg": {
+      "$value": {
+        "value": 8,
+        "unit": "px"
+      },
+      "$description": "Fotos e molduras grandes. Nada além de 8px."
+    }
+  },
+  "layout": {
+    "$type": "dimension",
+    "container": {
+      "$value": {
+        "value": 1240,
+        "unit": "px"
+      },
+      "$description": "Largura máxima do conteúdo."
+    },
+    "gutter": {
+      "$value": {
+        "value": 80,
+        "unit": "px"
+      },
+      "$description": "Margem lateral mínima no desktop (48px no tablet, 24px no celular)."
+    },
+    "nav-height": {
+      "$value": {
+        "value": 72,
+        "unit": "px"
+      },
+      "$description": "Altura do topo fixo (56px no celular)."
+    },
+    "control-height": {
+      "$value": {
+        "value": 44,
+        "unit": "px"
+      },
+      "$description": "Altura de botões e campos, e menor área de toque."
+    },
+    "measure": {
+      "$type": "number",
+      "$value": 64,
+      "$description": "Maior linha de texto corrido, em caracteres.",
+      "$extensions": {
+        "com.cam1la": {
+          "unit": "ch"
+        }
+      }
+    }
+  },
+  "ease": {
+    "$type": "cubicBezier",
+    "enter": {
+      "$value": [
+        0.23,
+        1,
+        0.32,
+        1
+      ],
+      "$description": "Entrar, sair e apertar."
+    },
+    "move": {
+      "$value": [
+        0.77,
+        0,
+        0.175,
+        1
+      ],
+      "$description": "Mover na tela."
+    }
+  },
+  "duration": {
+    "$type": "duration",
+    "press": {
+      "$value": {
+        "value": 140,
+        "unit": "ms"
+      },
+      "$description": "Resposta do botão ao apertar."
+    }
+  }
+}

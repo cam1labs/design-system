@@ -1,0 +1,55 @@
+/* Arquivo gerado por scripts/build.mjs. Edite tokens/ e rode "npm run build". */
+
+.c1-display {
+  font: 800 84px/88px var(--font-sans);
+  letter-spacing: -0.03em;
+  text-wrap: balance;
+}
+@media (width < 640px) {
+  .c1-display { font: 800 40px/44px var(--font-sans); letter-spacing: -0.025em; }
+}
+
+.c1-heading {
+  font: 700 56px/60px var(--font-sans);
+  letter-spacing: -0.025em;
+  text-wrap: balance;
+}
+@media (width < 640px) {
+  .c1-heading { font: 700 32px/36px var(--font-sans); letter-spacing: -0.02em; }
+}
+
+.c1-title {
+  font: 600 20px/28px var(--font-sans);
+  letter-spacing: -0.01em;
+  text-wrap: balance;
+}
+
+.c1-lead {
+  font: 400 20px/32px var(--font-sans);
+  letter-spacing: normal;
+  text-wrap: pretty;
+  max-width: var(--measure);
+}
+@media (width < 640px) {
+  .c1-lead { font: 400 18px/28px var(--font-sans); letter-spacing: normal; }
+}
+
+.c1-body {
+  font: 400 17px/26px var(--font-sans);
+  letter-spacing: normal;
+  text-wrap: pretty;
+  max-width: var(--measure);
+}
+@media (width < 1024px) {
+  .c1-body { font: 400 16px/25px var(--font-sans); letter-spacing: normal; }
+}
+
+.c1-label {
+  font: 500 13px/18px var(--font-sans);
+  letter-spacing: normal;
+}
+
+.c1-button {
+  font: 600 15px/20px var(--font-sans);
+  letter-spacing: normal;
+}

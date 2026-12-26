@@ -1,0 +1,162 @@
+{
+  "$schema": "https://www.designtokens.org/schemas/2025.10/format.json",
+  "color": {
+    "$type": "color",
+    "bg": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.9569,
+          0.9686,
+          0.9843
+        ],
+        "hex": "#f4f7fb"
+      },
+      "$description": "Fundo da página: o branco vidrado do azulejo. No escuro, azul quase preto."
+    },
+    "surface": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.8941,
+          0.9255,
+          0.9647
+        ],
+        "hex": "#e4ecf6"
+      },
+      "$description": "Painéis e blocos de apoio sobre bg. ink e ink-muted passam AA nele nos dois temas."
+    },
+    "line": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.8,
+          0.8196,
+          0.851
+        ],
+        "hex": "#ccd1d9"
+      },
+      "$description": "Linhas finas entre itens e listas. Só decoração: borda de campo ou botão usa ink-muted."
+    },
+    "ink": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.0863,
+          0.1216,
+          0.1882
+        ],
+        "hex": "#161f30"
+      },
+      "$description": "Texto principal e títulos sobre bg e surface. Nunca preto puro."
+    },
+    "ink-muted": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.298,
+          0.3373,
+          0.4
+        ],
+        "hex": "#4c5666"
+      },
+      "$description": "Texto de apoio, legendas e bordas de controles sobre bg e surface (mais de 6:1)."
+    },
+    "cobalt": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.1216,
+          0.2902,
+          0.6627
+        ],
+        "hex": "#1f4aa9"
+      },
+      "$description": "A cor de ação: botão principal, links e anel de foco. Uma ação cheia por tela."
+    },
+    "cobalt-press": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.0824,
+          0.2078,
+          0.5216
+        ],
+        "hex": "#153585"
+      },
+      "$description": "Botão principal ao passar o mouse e ao apertar."
+    },
+    "on-cobalt": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.9412,
+          0.9647,
+          0.9882
+        ],
+        "hex": "#f0f6fc"
+      },
+      "$description": "Texto e ícone em cima de cobalt e cobalt-press (botão principal)."
+    },
+    "cobalt-field": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.1216,
+          0.2902,
+          0.6627
+        ],
+        "hex": "#1f4aa9"
+      },
+      "$description": "Blocos grandes em azul: a faixa de abertura, uma seção inteira."
+    },
+    "on-field": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.9412,
+          0.9647,
+          0.9882
+        ],
+        "hex": "#f0f6fc"
+      },
+      "$description": "Texto em cima de cobalt-field nos dois temas."
+    },
+    "tile": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.0667,
+          0.1804,
+          0.4667
+        ],
+        "hex": "#112e77"
+      },
+      "$description": "O azul fundo do desenho de azulejo: padrões sobre cobalt-field e texto do botão principal invertido."
+    },
+    "danger": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.6902,
+          0.1647,
+          0.1765
+        ],
+        "hex": "#b02a2d"
+      },
+      "$description": "Erro em formulários, sempre junto de texto que explica. Sobre bg."
+    },
+    "success": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.1686,
+          0.4549,
+          0.251
+        ],
+        "hex": "#2b7440"
+      },
+      "$description": "Confirmação, sempre junto de texto. Sobre bg."
+    }
+  }
+}

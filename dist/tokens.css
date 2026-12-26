@@ -1,0 +1,82 @@
+/* Arquivo gerado por scripts/build.mjs. Edite tokens/ e rode "npm run build". */
+
+:root {
+  color-scheme: light;
+  --bg: #f4f7fb;
+  --surface: #e4ecf6;
+  --line: #ccd1d9;
+  --ink: #161f30;
+  --ink-muted: #4c5666;
+  --cobalt: #1f4aa9;
+  --cobalt-press: #153585;
+  --on-cobalt: #f0f6fc;
+  --cobalt-field: #1f4aa9;
+  --on-field: #f0f6fc;
+  --tile: #112e77;
+  --danger: #b02a2d;
+  --success: #2b7440;
+
+  --font-sans: "Schibsted Grotesk", "Helvetica Neue", Arial, system-ui, sans-serif;
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 64px;
+  --space-9: 96px;
+  --space-10: 128px;
+
+  --radius-none: 0px;
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+
+  --container: 1240px;
+  --gutter: 80px;
+  --nav-height: 72px;
+  --control-height: 44px;
+  --measure: 64ch;
+
+  --ease-enter: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-move: cubic-bezier(0.77, 0, 0.175, 1);
+  --duration-press: 140ms;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --bg: #0c1421;
+    --surface: #232d3e;
+    --line: #2f3848;
+    --ink: #eaeff5;
+    --ink-muted: #afb8c4;
+    --cobalt: #7aacf6;
+    --cobalt-press: #a0c6ff;
+    --on-cobalt: #0c1421;
+    --cobalt-field: #184097;
+    --on-field: #f0f6fc;
+    --tile: #0d2769;
+    --danger: #f07f77;
+    --success: #73c385;
+  }
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #0c1421;
+  --surface: #232d3e;
+  --line: #2f3848;
+  --ink: #eaeff5;
+  --ink-muted: #afb8c4;
+  --cobalt: #7aacf6;
+  --cobalt-press: #a0c6ff;
+  --on-cobalt: #0c1421;
+  --cobalt-field: #184097;
+  --on-field: #f0f6fc;
+  --tile: #0d2769;
+  --danger: #f07f77;
+  --success: #73c385;
+}

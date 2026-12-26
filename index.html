@@ -1,0 +1,297 @@
+<!doctype html>
+<!-- Arquivo gerado por scripts/build.mjs. Edite scripts/demo.mjs e rode "npm run build". -->
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>cam1labs design system</title>
+<meta name="description" content="Cores, tipografia, espaçamento e botão do design system do cam1la.com, nos temas claro e escuro.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="dist/tokens.css">
+<link rel="stylesheet" href="dist/typography.css">
+<link rel="stylesheet" href="components/button/button.css">
+<style>
+  * { box-sizing: border-box; min-width: 0; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--font-sans); font-variant-numeric: tabular-nums; }
+  h1, h2, h3, p, ul { margin: 0; padding: 0; }
+  ul { list-style: none; }
+  .wrap { max-width: calc(var(--container) + 2 * var(--gutter)); margin: 0 auto; padding-inline: var(--gutter); }
+  .muted { color: var(--ink-muted); }
+  .hero { padding-top: var(--space-9); }
+  .hero .c1-lead { margin-top: var(--space-5); }
+  .actions { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-5); margin-top: var(--space-6); }
+  .tiles { display: block; width: 100%; height: 112px; margin-top: var(--space-9); }
+  main > section { padding-block: var(--space-10); }
+  main > section + section { border-top: 1px solid var(--line); }
+  h2 { margin-bottom: 56px; }
+  .colors { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-6) var(--space-7); }
+  .colors li { display: grid; grid-template-columns: 96px minmax(0, 1fr); gap: var(--space-5); }
+  .colors .c1-body { margin-top: var(--space-2); }
+  .chip { height: 96px; border: 1px solid var(--line); }
+  .pairs { margin-top: var(--space-8); }
+  .pairs li { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: var(--space-2) var(--space-5); padding: var(--space-5); }
+  .types li { padding-block: var(--space-5); border-top: 1px solid var(--line); }
+  .types li p + p { margin-top: var(--space-3); }
+  .measures { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-8); }
+  .spaces li { display: grid; grid-template-columns: 72px 48px minmax(0, 1fr); align-items: center; padding-block: var(--space-2); }
+  .bar { height: var(--space-4); background: var(--ink); }
+  .corners { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-6); align-content: start; }
+  .corners li { display: grid; gap: var(--space-1); }
+  .corner { height: 96px; margin-bottom: var(--space-2); background: var(--surface); border: 1px solid var(--ink-muted); }
+  .buttons { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-4); padding: var(--space-6); }
+  .buttons.c1-field { margin-top: var(--space-5); }
+  footer { padding-block: var(--space-6) var(--space-8); border-top: 1px solid var(--line); }
+  @media (width < 1024px) {
+    .wrap { padding-inline: var(--space-7); }
+    .colors, .measures { grid-template-columns: minmax(0, 1fr); }
+  }
+  @media (width < 640px) {
+    .wrap { padding-inline: var(--space-5); }
+    .hero { padding-top: var(--space-8); }
+    .tiles { margin-top: var(--space-8); }
+    main > section { padding-block: var(--space-9); }
+    h2 { margin-bottom: var(--space-7); }
+    .colors li { grid-template-columns: 64px minmax(0, 1fr); gap: var(--space-4); }
+    .chip { height: 64px; }
+  }
+</style>
+</head>
+<body>
+<header class="c1-field hero">
+  <div class="wrap">
+    <h1 class="c1-display">cam1labs</h1>
+    <p class="c1-lead">Branco vidrado, azul cobalto e uma letra firme. O design system do cam1la.com, na versão 0.1.0.</p>
+    <div class="actions">
+      <a class="c1-btn c1-btn--primary" href="https://github.com/cam1labs/design-system">Ver no GitHub</a>
+      <a class="c1-link" href="#cor">Conhecer a base</a>
+    </div>
+  </div>
+  <svg class="tiles" aria-hidden="true">
+    <defs>
+      <pattern id="azulejo" width="56" height="56" patternUnits="userSpaceOnUse">
+        <rect width="48" height="48" fill="var(--on-field)"/>
+        <path fill="var(--tile)" d="M0 0h20A20 20 0 0 1 0 20ZM48 0v20A20 20 0 0 1 28 0ZM0 48V28A20 20 0 0 1 20 48ZM48 48H28A20 20 0 0 1 48 28Z"/>
+        <circle cx="24" cy="24" r="6" fill="var(--cobalt-field)"/>
+      </pattern>
+    </defs>
+    <rect width="100%" height="104" fill="url(#azulejo)"/>
+  </svg>
+</header>
+<main class="wrap">
+  <section id="cor">
+    <h2 class="c1-heading">Cor</h2>
+    <ul class="colors">
+        <li>
+          <span class="chip" style="background:var(--bg)"></span>
+          <div>
+            <h3 class="c1-title">bg</h3>
+            <p class="c1-label muted">claro #f4f7fb · escuro #0c1421</p>
+            <p class="c1-body">Fundo da página: o branco vidrado do azulejo. No escuro, azul quase preto.</p>
+          </div>
+        </li>
+        <li>
+          <span class="chip" style="background:var(--surface)"></span>
+          <div>
+            <h3 class="c1-title">surface</h3>
+            <p class="c1-label muted">claro #e4ecf6 · escuro #232d3e</p>
+            <p class="c1-body">Painéis e blocos de apoio sobre bg. ink e ink-muted passam AA nele nos dois temas.</p>
+          </div>
+        </li>
+        <li>
+          <span class="chip" style="background:var(--line)"></span>
+          <div>
+            <h3 class="c1-title">line</h3>
+            <p class="c1-label muted">claro #ccd1d9 · escuro #2f3848</p>
+            <p class="c1-body">Linhas finas entre itens e listas. Só decoração: borda de campo ou botão usa ink-muted.</p>
+          </div>
+        </li>
+        <li>
+          <span class="chip" style="background:var(--ink)"></span>
+          <div>
+            <h3 class="c1-title">ink</h3>
+            <p class="c1-label muted">claro #161f30 · escuro #eaeff5</p>
+            <p class="c1-body">Texto principal e títulos sobre bg e surface. Nunca preto puro.</p>
+          </div>
+        </li>
+        <li>
+          <span class="chip" style="background:var(--ink-muted)"></span>
+          <div>
+            <h3 class="c1-title">ink-muted</h3>
+            <p class="c1-label muted">claro #4c5666 · escuro #afb8c4</p>
+            <p class="c1-body">Texto de apoio, legendas e bordas de controles sobre bg e surface (mais de 6:1).</p>
+          </div>
+        </li>
+        <li>
+          <span class="chip" style="background:var(--cobalt)"></span>
+          <div>
+            <h3 class="c1-title">cobalt</h3>
+            <p class="c1-label muted">claro #1f4aa9 · escuro #7aacf6</p>
+            <p class="c1-body">A cor de ação: botão principal, links e anel de foco. Uma ação cheia por tela.</p>
+          </div>
+        </li>
+        <li>
+          <span class="chip" style="background:var(--cobalt-press)"></span>
+          <div>
+            <h3 class="c1-title">cobalt-press</h3>
+            <p class="c1-label muted">claro #153585 · escuro #a0c6ff</p>
+            <p class="c1-body">Botão principal ao passar o mouse e ao apertar.</p>
+          </div>
+        </li>
+        <li>
+          <span class="chip" style="background:var(--on-cobalt)"></span>
+          <div>
+            <h3 class="c1-title">on-cobalt</h3>
+            <p class="c1-label muted">claro #f0f6fc · escuro #0c1421</p>
+            <p class="c1-body">Texto e ícone em cima de cobalt e cobalt-press (botão principal).</p>
+          </div>
+        </li>
+        <li>
+          <span class="chip" style="background:var(--cobalt-field)"></span>
+          <div>
+            <h3 class="c1-title">cobalt-field</h3>
+            <p class="c1-label muted">claro #1f4aa9 · escuro #184097</p>
+            <p class="c1-body">Blocos grandes em azul: a faixa de abertura, uma seção inteira.</p>
+          </div>
+        </li>
+        <li>
+          <span class="chip" style="background:var(--on-field)"></span>
+          <div>
+            <h3 class="c1-title">on-field</h3>
+            <p class="c1-label muted">claro #f0f6fc · escuro #f0f6fc</p>
+            <p class="c1-body">Texto em cima de cobalt-field nos dois temas.</p>
+          </div>
+        </li>
+        <li>
+          <span class="chip" style="background:var(--tile)"></span>
+          <div>
+            <h3 class="c1-title">tile</h3>
+            <p class="c1-label muted">claro #112e77 · escuro #0d2769</p>
+            <p class="c1-body">O azul fundo do desenho de azulejo: padrões sobre cobalt-field e texto do botão principal invertido.</p>
+          </div>
+        </li>
+        <li>
+          <span class="chip" style="background:var(--danger)"></span>
+          <div>
+            <h3 class="c1-title">danger</h3>
+            <p class="c1-label muted">claro #b02a2d · escuro #f07f77</p>
+            <p class="c1-body">Erro em formulários, sempre junto de texto que explica. Sobre bg.</p>
+          </div>
+        </li>
+        <li>
+          <span class="chip" style="background:var(--success)"></span>
+          <div>
+            <h3 class="c1-title">success</h3>
+            <p class="c1-label muted">claro #2b7440 · escuro #73c385</p>
+            <p class="c1-body">Confirmação, sempre junto de texto. Sobre bg.</p>
+          </div>
+        </li>
+    </ul>
+    <ul class="pairs">
+          <li style="color:var(--ink);background:var(--bg)">
+            <span class="c1-title">Texto principal sobre o fundo</span>
+            <span class="c1-label">15,4:1 no claro · 16,0:1 no escuro</span>
+          </li>
+          <li style="color:var(--ink-muted);background:var(--surface)">
+            <span class="c1-title">Texto de apoio sobre um painel</span>
+            <span class="c1-label">6,2:1 no claro · 6,9:1 no escuro</span>
+          </li>
+          <li style="color:var(--cobalt);background:var(--bg)">
+            <span class="c1-title">Link sobre o fundo</span>
+            <span class="c1-label">7,5:1 no claro · 8,0:1 no escuro</span>
+          </li>
+          <li style="color:var(--on-cobalt);background:var(--cobalt)">
+            <span class="c1-title">Texto do botão principal</span>
+            <span class="c1-label">7,4:1 no claro · 8,0:1 no escuro</span>
+          </li>
+          <li style="color:var(--on-field);background:var(--cobalt-field)">
+            <span class="c1-title">Texto sobre bloco cobalto</span>
+            <span class="c1-label">7,4:1 no claro · 8,7:1 no escuro</span>
+          </li>
+    </ul>
+  </section>
+  <section id="tipografia">
+    <h2 class="c1-heading">Tipografia</h2>
+    <ul class="types">
+        <li>
+          <p class="c1-label muted">display · 84/88, peso 800 · celular 40/44</p>
+          <p class="c1-display">Produto, testes e o que eu aprendo</p>
+        </li>
+        <li>
+          <p class="c1-label muted">heading · 56/60, peso 700 · celular 32/36</p>
+          <p class="c1-heading">Projetos</p>
+        </li>
+        <li>
+          <p class="c1-label muted">title · 20/28, peso 600</p>
+          <p class="c1-title">Nome de um projeto</p>
+        </li>
+        <li>
+          <p class="c1-label muted">lead · 20/32, peso 400 · celular 18/28</p>
+          <p class="c1-lead">Um parágrafo de abertura logo abaixo do título.</p>
+        </li>
+        <li>
+          <p class="c1-label muted">body · 17/26, peso 400 · celular 16/25</p>
+          <p class="c1-body">Texto corrido com no máximo 64 caracteres por linha, para a leitura não cansar.</p>
+        </li>
+        <li>
+          <p class="c1-label muted">label · 13/18, peso 500</p>
+          <p class="c1-label">Publicado em dezembro de 2026</p>
+        </li>
+        <li>
+          <p class="c1-label muted">button · 15/20, peso 600</p>
+          <p class="c1-button">Ver projetos</p>
+        </li>
+    </ul>
+  </section>
+  <section id="medidas">
+    <h2 class="c1-heading">Espaçamento e cantos</h2>
+    <div class="measures">
+      <ul class="spaces">
+          <li><span class="c1-label">space-1</span><span class="c1-label muted">4px</span><span class="bar" style="width:var(--space-1)"></span></li>
+          <li><span class="c1-label">space-2</span><span class="c1-label muted">8px</span><span class="bar" style="width:var(--space-2)"></span></li>
+          <li><span class="c1-label">space-3</span><span class="c1-label muted">12px</span><span class="bar" style="width:var(--space-3)"></span></li>
+          <li><span class="c1-label">space-4</span><span class="c1-label muted">16px</span><span class="bar" style="width:var(--space-4)"></span></li>
+          <li><span class="c1-label">space-5</span><span class="c1-label muted">24px</span><span class="bar" style="width:var(--space-5)"></span></li>
+          <li><span class="c1-label">space-6</span><span class="c1-label muted">32px</span><span class="bar" style="width:var(--space-6)"></span></li>
+          <li><span class="c1-label">space-7</span><span class="c1-label muted">48px</span><span class="bar" style="width:var(--space-7)"></span></li>
+          <li><span class="c1-label">space-8</span><span class="c1-label muted">64px</span><span class="bar" style="width:var(--space-8)"></span></li>
+          <li><span class="c1-label">space-9</span><span class="c1-label muted">96px</span><span class="bar" style="width:var(--space-9)"></span></li>
+          <li><span class="c1-label">space-10</span><span class="c1-label muted">128px</span><span class="bar" style="width:var(--space-10)"></span></li>
+      </ul>
+      <ul class="corners">
+          <li><span class="corner" style="border-radius:var(--radius-none)"></span><span class="c1-label">radius-none</span><span class="c1-label muted">0px</span></li>
+          <li><span class="corner" style="border-radius:var(--radius-sm)"></span><span class="c1-label">radius-sm</span><span class="c1-label muted">4px</span></li>
+          <li><span class="corner" style="border-radius:var(--radius-md)"></span><span class="c1-label">radius-md</span><span class="c1-label muted">6px</span></li>
+          <li><span class="corner" style="border-radius:var(--radius-lg)"></span><span class="c1-label">radius-lg</span><span class="c1-label muted">8px</span></li>
+      </ul>
+    </div>
+  </section>
+  <section id="botao">
+    <h2 class="c1-heading">Botão</h2>
+    <div class="buttons">
+      <button class="c1-btn c1-btn--primary" type="button">Ver projetos</button>
+      <button class="c1-btn c1-btn--secondary" type="button">Baixar currículo</button>
+      <button class="c1-btn c1-btn--secondary" type="button" disabled>Indisponível</button>
+      <a class="c1-link" href="#botao">Fale comigo</a>
+    </div>
+    <div class="buttons c1-field">
+      <button class="c1-btn c1-btn--primary" type="button">Ver projetos</button>
+      <a class="c1-link" href="#botao">Fale comigo</a>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="wrap">
+    <button class="c1-btn c1-btn--secondary" type="button" id="theme">Trocar o tema</button>
+  </div>
+</footer>
+<script>
+  document.getElementById('theme').addEventListener('click', () => {
+    const root = document.documentElement;
+    const dark = root.dataset.theme ? root.dataset.theme === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
+    root.dataset.theme = dark ? 'light' : 'dark';
+  });
+</script>
+</body>
+</html>
