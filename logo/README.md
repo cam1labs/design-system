@@ -14,7 +14,8 @@ O nome escrito na Schibsted Grotesk, em peso 800, com um "l" desenhado: a haste 
 | `cam1la-on-cobalt.svg`, `cam1labs-on-cobalt.svg` | Sobre `cobalt-field` |
 | `cam1la-one-color.svg`, `cam1labs-one-color.svg` | Com menos de 24px de altura ou em impressão de uma cor |
 | `symbol.svg` | Foto de perfil, ícone de aplicativo e outros espaços quadrados |
-| `symbol-32.png`, `symbol-180.png`, `symbol-1024.png` | O símbolo em PNG: ícone do site, ícone no celular e redes sociais |
+| `symbol-1024.png` | O símbolo em PNG, para redes sociais |
+| `favicon/` | O ícone do site, na aba do navegador e na tela inicial do celular |
 
 O nome já está em curvas, então não depende da fonte instalada.
 
@@ -23,6 +24,26 @@ O nome já está em curvas, então não depende da fonte instalada.
 ```
 
 A versão de uma cor usa `currentColor`: com o SVG dentro do HTML, ela segue a cor do texto. Em um `<img>`, sai preta.
+
+## Favicon
+
+É o símbolo redesenhado para tamanhos pequenos: o "l" é mais grosso e as duas peças se encostam, para continuar nítido em 16px.
+
+| Arquivo | Onde aparece |
+|---|---|
+| `favicon/favicon.svg` | Aba dos navegadores atuais |
+| `favicon/favicon.ico` | Navegadores antigos e buscadores, em 16, 32 e 48px |
+| `favicon/apple-touch-icon.png` | Tela inicial do iPhone e do iPad, em 180px |
+
+Copie os três para a raiz do site e coloque no `<head>`:
+
+```html
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+```
+
+O mesmo favicon vale para o cam1la.com e para os experimentos do cam1labs. Acima de 48px, use o símbolo.
 
 ## Regras
 

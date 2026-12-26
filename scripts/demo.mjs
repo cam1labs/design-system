@@ -38,6 +38,18 @@ export function renderDemo({ base, themes, version, entries, contrast }) {
           <p class="c1-label muted">${use}</p>
         </li>`).join('');
 
+  const faviconRows = Object.entries({ light: 'clara', dark: 'escura' }).map(([theme, name]) => {
+    const color = (token) => themes[theme][token].$value.hex;
+    return `
+        <li>
+          <div class="logo" style="background:${color('surface')};color:${color('ink')}">
+            <p class="tab c1-label" style="background:${color('bg')}"><img src="logo/favicon/favicon.svg" alt="" width="16" height="16">cam1la</p>
+            <div class="icons">${[16, 32, 48].map((size) => `<img src="logo/favicon/favicon.svg" alt="Favicon em ${size}px" width="${size}" height="${size}">`).join('')}</div>
+          </div>
+          <p class="c1-label muted">Favicon em uma aba ${name} e em 16, 32 e 48px</p>
+        </li>`;
+  }).join('');
+
   const colorRows = entries(themes.light).map(([name, token]) => `
         <li>
           <span class="chip" style="background:var(--${name})"></span>
@@ -81,8 +93,9 @@ export function renderDemo({ base, themes, version, entries, contrast }) {
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>cam1labs design system</title>
 <meta name="description" content="Logo, cores, tipografia, espaçamento e botão do design system do cam1la.com, nos temas claro e escuro.">
-<link rel="icon" href="logo/symbol.svg" type="image/svg+xml">
-<link rel="apple-touch-icon" href="logo/symbol-180.png">
+<link rel="icon" href="logo/favicon/favicon.ico" sizes="32x32">
+<link rel="icon" href="logo/favicon/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="logo/favicon/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&display=swap">
@@ -106,8 +119,10 @@ export function renderDemo({ base, themes, version, entries, contrast }) {
   h2 { margin-bottom: 56px; }
   .logos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-6); }
   .logo { display: flex; flex-direction: column; align-items: flex-start; justify-content: center; gap: var(--space-6); height: 280px; margin-bottom: var(--space-3); padding: var(--space-6); border: 1px solid var(--line); }
-  .logo img { display: block; height: 56px; max-width: 100%; }
-  .logo .symbol { height: 128px; margin: auto; }
+  .logo > img { display: block; height: 56px; max-width: 100%; }
+  .tab { display: flex; align-items: center; gap: var(--space-2); width: 200px; max-width: 100%; padding: var(--space-3) var(--space-4); border-radius: var(--radius-lg); }
+  .icons { display: flex; align-items: flex-end; gap: var(--space-5); }
+  .logo > .symbol { height: 128px; margin: auto; }
   .colors { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-6) var(--space-7); }
   .colors li { display: grid; grid-template-columns: 96px minmax(0, 1fr); gap: var(--space-5); }
   .colors .c1-body { margin-top: var(--space-2); }
@@ -139,7 +154,7 @@ export function renderDemo({ base, themes, version, entries, contrast }) {
     .colors li { grid-template-columns: 64px minmax(0, 1fr); gap: var(--space-4); }
     .chip { height: 64px; }
     .logo { height: 200px; }
-    .logo img { height: 36px; }
+    .logo > img { height: 36px; }
   }
 </style>
 </head>
@@ -171,7 +186,7 @@ export function renderDemo({ base, themes, version, entries, contrast }) {
         <li>
           <div class="logo"><img class="symbol" src="logo/symbol.svg" alt="Símbolo do cam1la"></div>
           <p class="c1-label muted">Símbolo, para espaços quadrados</p>
-        </li>
+        </li>${faviconRows}
     </ul>
   </section>
   <section id="cor">

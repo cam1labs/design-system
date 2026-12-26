@@ -6,8 +6,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>cam1labs design system</title>
 <meta name="description" content="Logo, cores, tipografia, espaçamento e botão do design system do cam1la.com, nos temas claro e escuro.">
-<link rel="icon" href="logo/symbol.svg" type="image/svg+xml">
-<link rel="apple-touch-icon" href="logo/symbol-180.png">
+<link rel="icon" href="logo/favicon/favicon.ico" sizes="32x32">
+<link rel="icon" href="logo/favicon/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="logo/favicon/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&display=swap">
@@ -31,8 +32,10 @@
   h2 { margin-bottom: 56px; }
   .logos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-6); }
   .logo { display: flex; flex-direction: column; align-items: flex-start; justify-content: center; gap: var(--space-6); height: 280px; margin-bottom: var(--space-3); padding: var(--space-6); border: 1px solid var(--line); }
-  .logo img { display: block; height: 56px; max-width: 100%; }
-  .logo .symbol { height: 128px; margin: auto; }
+  .logo > img { display: block; height: 56px; max-width: 100%; }
+  .tab { display: flex; align-items: center; gap: var(--space-2); width: 200px; max-width: 100%; padding: var(--space-3) var(--space-4); border-radius: var(--radius-lg); }
+  .icons { display: flex; align-items: flex-end; gap: var(--space-5); }
+  .logo > .symbol { height: 128px; margin: auto; }
   .colors { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-6) var(--space-7); }
   .colors li { display: grid; grid-template-columns: 96px minmax(0, 1fr); gap: var(--space-5); }
   .colors .c1-body { margin-top: var(--space-2); }
@@ -64,7 +67,7 @@
     .colors li { grid-template-columns: 64px minmax(0, 1fr); gap: var(--space-4); }
     .chip { height: 64px; }
     .logo { height: 200px; }
-    .logo img { height: 36px; }
+    .logo > img { height: 36px; }
   }
 </style>
 </head>
@@ -117,6 +120,20 @@
         <li>
           <div class="logo"><img class="symbol" src="logo/symbol.svg" alt="Símbolo do cam1la"></div>
           <p class="c1-label muted">Símbolo, para espaços quadrados</p>
+        </li>
+        <li>
+          <div class="logo" style="background:#e4ecf6;color:#161f30">
+            <p class="tab c1-label" style="background:#f4f7fb"><img src="logo/favicon/favicon.svg" alt="" width="16" height="16">cam1la</p>
+            <div class="icons"><img src="logo/favicon/favicon.svg" alt="Favicon em 16px" width="16" height="16"><img src="logo/favicon/favicon.svg" alt="Favicon em 32px" width="32" height="32"><img src="logo/favicon/favicon.svg" alt="Favicon em 48px" width="48" height="48"></div>
+          </div>
+          <p class="c1-label muted">Favicon em uma aba clara e em 16, 32 e 48px</p>
+        </li>
+        <li>
+          <div class="logo" style="background:#232d3e;color:#eaeff5">
+            <p class="tab c1-label" style="background:#0c1421"><img src="logo/favicon/favicon.svg" alt="" width="16" height="16">cam1la</p>
+            <div class="icons"><img src="logo/favicon/favicon.svg" alt="Favicon em 16px" width="16" height="16"><img src="logo/favicon/favicon.svg" alt="Favicon em 32px" width="32" height="32"><img src="logo/favicon/favicon.svg" alt="Favicon em 48px" width="48" height="48"></div>
+          </div>
+          <p class="c1-label muted">Favicon em uma aba escura e em 16, 32 e 48px</p>
         </li>
     </ul>
   </section>

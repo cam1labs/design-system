@@ -31,7 +31,7 @@ Cada token vira uma variável CSS: `var(--ink)`, `var(--space-5)`, `var(--radius
 | `tokens/` | A fonte da verdade, no padrão [W3C Design Tokens 2025.10](https://www.designtokens.org/tr/2025.10/) |
 | `dist/` | CSS gerado a partir dos tokens. Não edite à mão |
 | `components/` | Componentes, cada um com CSS e regras de uso. Por enquanto, o [botão](components/button/README.md) |
-| `logo/` | O logo do cam1la e do cam1labs, o símbolo e as [regras de uso](logo/README.md) |
+| `logo/` | O logo do cam1la e do cam1labs, o símbolo, o favicon e as [regras de uso](logo/README.md) |
 | `index.html` | Página de demonstração, também gerada |
 | `scripts/` | O que gera e confere os arquivos. Só precisa do Node 20 ou mais novo, sem instalar nada |
 
